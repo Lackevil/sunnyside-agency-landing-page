@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunnyside Agency Landing Page Main</title>
+    <!-- Description -->
+    <meta
+      name="description"
+      content="This challenge will be a perfect test of your layout and responsive skills. There's a tiny bit of JS for the mobile menu, but the focus is HTML & CSS."
+    />
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <header class="header">
+        <div class="container">
+          <a href="#" class="header__logo">
+            <img
+              src="./src/assets/images/logo.svg"
+              alt="Sunnyside's logo"
+              width="175"
+              height="35"
+            />
+          </a>
+          <nav class="header__nav nav" aria-label="navigation menu">
+            <ul class="nav__list">
+              <li class="nav__item"><a href="#" class="nav__link">About</a></li>
+              <li class="nav__item">
+                <a href="#" class="nav__link">Services</a>
+              </li>
+              <li class="nav__item">
+                <a href="#" class="nav__link">Projects</a>
+              </li>
+            </ul>
+            <a href="#" class="nav__button button">Contact</a>
+          </nav>
+          <button id="burgerBtn" aria-label="Burger menu">
+            <img
+              src="./src/assets/images/icon-hamburger.svg"
+              alt=""
+              width="24"
+              height="18"
+            />
+          </button>
+        </div>
+      </header>
+      <main class="main">
+        <section class="hero">
+          <h1 class="hero__title">We are creatives</h1>
+        </section>
+        <section class="promo">
+          <article class="promo__content">
+            <div class="promo__inner">
+              <h2 class="promo__title">Transform your brand</h2>
+              <p class="promo__description">
+                We are a full-service creative agency specializing in helping
+                brands grow fast. Engage your clients through compelling visuals
+                that do most of the marketing for you.
+              </p>
+              <a href="#" class="promo__btn">Learn more</a>
+            </div>
+          </article>
+          <div class="promo__image">
+            <picture>
+              <source
+                media="(min-width: 768px)"
+                srcset="./src/assets/images/desktop/image-transform.jpg"
+                loading="lazy"
+              />
+              <img
+                src="./src/assets/images/mobile/image-transform.jpg"
+                alt="An egg"
+                width="750"
+                height="624"
+                loading="lazy"
+              />
+            </picture>
+          </div>
+        </section>
+        <section class="promo promo-red">
+          <div class="promo__image">
+            <picture>
+              <source
+                media="(min-width: 768px)"
+                srcset="./src/assets/images/desktop/image-stand-out.jpg"
+                loading="lazy"
+              />
+              <img
+                src="./src/assets/images/mobile/image-stand-out.jpg"
+                alt="A red glass"
+                width="750"
+                height="624"
+                loading="lazy"
+              />
+            </picture>
+          </div>
+          <article class="promo__content">
+            <div class="promo__inner">
+              <h2 class="promo__title">Stand out to the right audience</h2>
+              <p class="promo__description">
+                Using a collaborative formula of designers, researchers,
+                photographers, videographers, and copywriters, we'll build and
+                extend your brand in digital places.
+              </p>
+              <a href="#" class="promo__btn btn-red">Learn more</a>
+            </div>
+          </article>
+        </section>
+        <section class="features">
+          <article class="features__item">
+            <h2 class="features__title">Graphic Design</h2>
+            <p class="features__description">
+              Great design makes you memorable. We deliver artwork that
+              underscores your brand message and captures potential clients'
+              attention.
+            </p>
+          </article>
+          <article class="features__item">
+            <h2 class="features__title">Photography</h2>
+            <p class="features__description">
+              Increase your credibility by getting the most stunning,
+              high-quality photos that improve your business image.
+            </p>
+          </article>
+        </section>
+        <section class="reviews">
+          <h2 class="reviews__title">Client testimonials</h2>
+          <div class="reviews__row">
+            <article class="reviews__item review">
+              <div class="review__image">
+                <img
+                  src="./src/assets/images/image-emily.jpg"
+                  alt="A blond girl"
+                  width="75"
+                  height="75"
+                  loading="lazy"
+                />
+              </div>
+              <div class="review__text">
+                We put our trust in Sunnyside and they delivered, making sure
+                our needs were met and deadlines were always hit.
+              </div>
+              <div class="review__author">
+                <span class="review__name">Emily R.</span>
+                <span class="review__position">Marketing Director</span>
+              </div>
+            </article>
+            <article class="reviews__item review">
+              <div class="review__image">
+                <img
+                  src="./src/assets/images/image-thomas.jpg"
+                  alt="A man smiles"
+                  width="75"
+                  height="75"
+                  loading="lazy"
+                />
+              </div>
+              <div class="review__text">
+                Sunnyside's enthusiasm coupled with their keen interest in our
+                brand's success made it a satisfying and enjoyable experience.
+              </div>
+              <div class="review__author">
+                <span class="review__name">Thomas S.</span>
+                <span class="review__position">Chief Operating Officer</span>
+              </div>
+            </article>
+            <article class="reviews__item review">
+              <div class="review__image">
+                <img
+                  src="./src/assets/images/image-jennie.jpg"
+                  alt="A short hair woman"
+                  width="75"
+                  height="75"
+                  loading="lazy"
+                />
+              </div>
+              <div class="review__text">
+                Incredible end result! Our sales increased over 400% when we
+                worked with Sunnyside. Highly recommended!
+              </div>
+              <div class="review__author">
+                <span class="review__name">Jennie F.</span>
+                <span class="review__position">Business Owner</span>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section class="gallery">
+          <article class="gallery__item">
+            <picture>
+              <source
+                media="(min-width: 768px)"
+                srcset="
+                  ./src/assets/images/mobile/image-gallery-milkbottles.jpg
+                "
+              />
+              <img
+                src="./src/assets/images/desktop/image-gallery-milkbottles.jpg"
+                alt="Milk bottles"
+                width="360"
+                height="450"
+              />
+            </picture>
+          </article>
+          <article class="gallery__item">
+            <picture>
+              <source
+                media="(min-width: 768px)"
+                srcset="./src/assets/images/mobile/image-gallery-orange.jpg"
+              />
+              <img
+                src="./src/assets/images/desktop/image-gallery-orange.jpg"
+                alt="An orange in a plate"
+                width="360"
+                height="450"
+              />
+            </picture>
+          </article>
+          <article class="gallery__item">
+            <picture>
+              <source
+                media="(min-width: 768px)"
+                srcset="./src/assets/images/mobile/image-gallery-cone.jpg"
+              />
+              <img
+                src="./src/assets/images/desktop/image-gallery-cone.jpg"
+                alt="A cone"
+                width="360"
+                height="450"
+              />
+            </picture>
+          </article>
+          <article class="gallery__item">
+            <picture>
+              <source
+                media="(min-width: 768px)"
+                srcset="
+                  ./src/assets/images/desktop/image-gallery-sugarcubes.jpg
+                "
+              />
+              <img
+                src="./src/assets/images/desktop/image-gallery-sugarcubes.jpg"
+                alt="Sugarcubes"
+                width="360"
+                height="450"
+              />
+            </picture>
+          </article>
+        </section>
+      </main>
+      <footer class="footer">
+        <a href="#" class="footer__logo">
+          <img
+            src="./src/assets/images/logo-footer.svg"
+            alt="Sunnyside's logo"
+            width="175"
+            height="35"
+            loading="lazy"
+          />
+        </a>
+        <nav class="footer__nav" aria-label="navigation menu">
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a href="#" class="footer__link">About</a>
+            </li>
+            <li class="footer__item">
+              <a href="#" class="footer__link">Services</a>
+            </li>
+            <li class="footer__item">
+              <a href="#" class="footer__link">Projects</a>
+            </li>
+          </ul>
+        </nav>
+        <ul class="footer__social-list social-list">
+          <li class="social-list__item">
+            <a href="#" class="social-list__link"
+              ><img
+                src="./src/assets/images/icon-facebook.svg"
+                width="20"
+                height="20"
+                alt="Facebook"
+                loading="lazy"
+            /></a>
+          </li>
+          <li class="social-list__item">
+            <a href="#" class="social-list__link"
+              ><img
+                src="./src/assets/images/icon-instagram.svg"
+                width="20"
+                height="20"
+                alt="Instagram"
+                loading="lazy"
+            /></a>
+          </li>
+          <li class="social-list__item">
+            <a href="#" class="social-list__link"
+              ><img
+                src="./src/assets/images/icon-twitter.svg"
+                width="20"
+                height="20"
+                alt="Twitter"
+            /></a>
+          </li>
+          <li class="social-list__item">
+            <a href="#" class="social-list__link"
+              ><img
+                src="./src/assets/images/icon-pinterest.svg"
+                width="20"
+                height="20"
+                alt="Pinterest"
+                loading="lazy"
+            /></a>
+          </li>
+        </ul>
+      </footer>
+    </div>
+    <!-- Scripts -->
+    <script type="module" src="./src/js/main.js"></script>
+  </body>
+</html>

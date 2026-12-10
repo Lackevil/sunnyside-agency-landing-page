@@ -1,0 +1,85 @@
+// ----- Promo -----
+
+@use '../abstracts' as *;
+
+.promo {
+  display: flex;
+  flex-direction: column-reverse;
+
+  &.promo-red {
+    flex-direction: column;
+  }
+
+  &__content {
+    display: flex;
+    flex: 0 1 50%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+  }
+
+  &__inner {
+    max-width: 450px;
+    text-align: center;
+  }
+
+  &__title {
+    margin-bottom: clamp(25px, 5vw, 35px);
+    color: $grey-950;
+    font-weight: 900;
+    font-size: clamp(3rem, 5vw, 4.5rem);
+    line-height: 110%;
+    font-family: $font-second;
+    text-align: center;
+  }
+
+  &__description {
+    margin-bottom: clamp(25px, 5vw, 35px);
+    color: $grey-400;
+    line-height: 150%;
+  }
+
+  &__image {
+    flex: 0 1 50%;
+
+    & img {
+      @include responsive-img;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+@media (min-width: $bp-md) {
+  .promo {
+    flex-direction: initial;
+
+    &.promo-red {
+      flex-direction: row;
+    }
+
+    &__content {
+      padding: 40px 20px;
+    }
+
+    &__inner {
+      max-width: 450px;
+      text-align: left;
+    }
+
+    &__title {
+      text-align: left;
+    }
+  }
+}
+
+@media (min-width: $bp-lg) {
+  .promo {
+    &__content {
+      padding: 20px;
+    }
+  }
+}
+
+// ----- Promo -----

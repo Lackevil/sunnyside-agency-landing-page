@@ -1,0 +1,39 @@
+// ----- Button More -----
+
+@use '../abstracts' as *;
+
+.promo__btn {
+  position: relative;
+  margin-left: 10px;
+  color: $grey-950;
+  font-weight: 900;
+  font-size: 1.6rem;
+  font-family: $font-second;
+  text-transform: uppercase;
+
+  &::before {
+    position: absolute;
+    bottom: -3px;
+    left: -10%;
+    opacity: 0.3;
+    z-index: -1;
+    transition: opacity 0.3s ease;
+    border-radius: 25px;
+    background-color: $yellow-500;
+    width: 120%;
+    height: 10px;
+    content: '';
+  }
+
+  &:hover::before {
+    opacity: 1;
+  }
+
+  &.btn-red {
+    &::before {
+      background-color: $red-400;
+    }
+  }
+}
+
+// ----- Button More -----

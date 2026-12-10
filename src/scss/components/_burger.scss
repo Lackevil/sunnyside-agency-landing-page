@@ -1,0 +1,26 @@
+// ----- Burger -----
+
+@use '../abstracts' as *;
+
+#burgerBtn {
+  display: block;
+  z-index: 3;
+  transition: transform 0.3s ease-in-out;
+  background: none;
+
+  &.active {
+    transform: rotate(90deg);
+  }
+
+  & > img {
+    @include responsive-img;
+  }
+}
+
+@media (min-width: $bp-md) {
+  #burgerBtn {
+    display: none;
+  }
+}
+
+// ----- Burger -----

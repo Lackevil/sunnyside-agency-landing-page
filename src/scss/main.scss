@@ -1,0 +1,37 @@
+// ----- Main -----
+
+// Use
+
+@use 'abstracts' as *;
+@use 'base';
+@use 'layout';
+@use 'components';
+
+// Global
+
+body {
+  background-color: #fffbf9;
+  color: $grey-600;
+  font-weight: 600;
+  font-size: $font-size;
+  font-family: $font-main;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  overflow: hidden;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 20px;
+  max-width: 1420px;
+}
+
+.main {
+  flex: 1 1 auto;
+}
+
+// ----- Main -----

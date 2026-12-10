@@ -1,0 +1,42 @@
+// ----- Review -----
+
+@use '../abstracts' as *;
+
+.review {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  &__image {
+    margin-bottom: clamp(30px, 5vw, 60px);
+    border-radius: 50%;
+    overflow: hidden;
+  }
+
+  &__text {
+    margin-bottom: clamp(30px, 5vw, 80px);
+    line-height: 150%;
+    text-align: center;
+  }
+
+  &__author {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  &__name {
+    color: $grey-950;
+    font-weight: 900;
+    font-size: 1.9rem;
+    font-family: $font-second;
+  }
+
+  &__position {
+    color: $grey-400;
+    font-size: 1.4rem;
+  }
+}
+
+// ----- Review -----

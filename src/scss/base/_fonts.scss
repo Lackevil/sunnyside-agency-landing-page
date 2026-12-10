@@ -1,0 +1,33 @@
+// ----- Fonts -----
+
+@font-face {
+  font-style: normal;
+  font-weight: 600;
+  src:
+    url('../../assets/fonts/Barlow-SemiBold.woff2') format('woff2'),
+    url('../../assets/fonts/Barlow-SemiBold.woff') format('woff');
+  font-family: 'Barlow';
+  font-display: swap;
+}
+
+@font-face {
+  font-style: normal;
+  font-weight: bold;
+  src:
+    url('../../assets/fonts/Fraunces72pt-Bold.woff2') format('woff2'),
+    url('../../assets/fonts/Fraunces72pt-Bold.woff') format('woff');
+  font-family: 'Fraunces';
+  font-display: swap;
+}
+
+@font-face {
+  font-style: normal;
+  font-weight: 900;
+  src:
+    url('../../assets/fonts/Fraunces72pt-Black.woff2') format('woff2'),
+    url('../../assets/fonts/Fraunces72pt-Black.woff') format('woff');
+  font-family: 'Fraunces';
+  font-display: swap;
+}
+
+// ----- Fonts -----

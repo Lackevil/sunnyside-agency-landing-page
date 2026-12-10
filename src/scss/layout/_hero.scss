@@ -1,0 +1,46 @@
+// ----- Hero -----
+
+@use '../abstracts' as *;
+
+.hero {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  background: url('../../assets/images/mobile/image-header.jpg') center / cover
+    no-repeat;
+  background-attachment: fixed;
+  height: 100dvh;
+
+  &::after {
+    display: block;
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: url('../../assets/images/icon-arrow-down.svg');
+    width: 36px;
+    height: 114px;
+    content: '';
+  }
+
+  &__title {
+    margin-top: clamp(150px, 20vw, 200px);
+    color: $white;
+    font-weight: 900;
+    font-size: clamp(3rem, 10vw, 6rem);
+    line-height: 140%;
+    font-family: $font-second;
+    letter-spacing: 10px;
+    text-align: center;
+    text-transform: uppercase;
+  }
+}
+
+@media (min-width: $bp-md) {
+  .hero {
+    background: url('../../assets/images/desktop/image-header.jpg') center /
+      cover no-repeat;
+  }
+}
+
+// ----- Hero -----

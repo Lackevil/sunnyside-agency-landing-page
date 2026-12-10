@@ -1,0 +1,70 @@
+// ----- Features -----
+
+@use '../abstracts' as *;
+
+.features {
+  display: grid;
+  grid-template-rows: repeat(2, 600px);
+  grid-template-columns: 1fr;
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 20px;
+    text-align: center;
+
+    &:nth-child(1) {
+      background: url('../../assets/images/mobile/image-graphic-design.jpg')
+        center / cover;
+      color: $green-800-graphic-design-text;
+    }
+
+    &:nth-child(2) {
+      background: url('../../assets/images/mobile/image-photography.jpg')
+        center / cover;
+      color: $blue-800-photography-text;
+    }
+  }
+
+  &__title {
+    margin-bottom: 30px;
+    font-weight: 900;
+    font-size: 3rem;
+    font-family: $font-second;
+  }
+
+  &__description {
+    opacity: 0.8;
+    margin-bottom: 70px;
+    max-width: 340px;
+    font-size: 1.6rem;
+    line-height: 160%;
+  }
+}
+
+@media (min-width: $bp-md) {
+  .features {
+    grid-template-rows: 600px;
+    grid-template-columns: repeat(2, 1fr);
+
+    &__item {
+      &:nth-child(1) {
+        background: url('../../assets/images/desktop/image-graphic-design.jpg')
+          center / cover;
+      }
+
+      &:nth-child(2) {
+        background: url('../../assets/images/desktop/image-photography.jpg')
+          center / cover;
+      }
+    }
+
+    &__description {
+      margin-bottom: 60px;
+    }
+  }
+}
+
+// ----- Features -----

@@ -1,0 +1,26 @@
+// ----- Button -----
+
+@use '../abstracts' as *;
+
+.button {
+  transition: all 0.2s ease;
+  border-radius: 50px;
+  background-color: $yellow-500;
+  padding: 20px 30px;
+  color: $grey-950;
+  font-family: $font-second;
+  text-transform: uppercase;
+
+  &:hover {
+    background-color: #6eceff;
+    color: $white;
+  }
+}
+
+@media (min-width: $bp-md) {
+  .button {
+    background-color: $white;
+  }
+}
+
+// ----- Button -----

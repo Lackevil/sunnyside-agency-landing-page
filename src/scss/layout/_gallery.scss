@@ -1,0 +1,44 @@
+// ----- Gallery -----
+
+@use '../abstracts' as *;
+
+.gallery {
+  display: grid;
+  grid-template-rows: repeat(2, 200px);
+  grid-template-columns: repeat(2, 1fr);
+
+  &__item {
+    & img {
+      width: 100%;
+      object-fit: cover;
+      object-position: center -150px;
+    }
+  }
+}
+
+@media (min-width: $bp-sm) {
+  .gallery {
+    grid-template-rows: repeat(2, 300px);
+
+    &__item {
+      & img {
+        object-position: center -100px;
+      }
+    }
+  }
+}
+
+@media (min-width: $bp-md) {
+  .gallery {
+    grid-template-rows: initial;
+    grid-template-columns: repeat(4, 1fr);
+
+    &__item {
+      & img {
+        object-position: initial;
+      }
+    }
+  }
+}
+
+// ----- Gallery -----
